@@ -1,0 +1,142 @@
+(footprint "L_10_02"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
+	(tags "inductor")
+	(property "Reference" "REF**"
+		(at 2.1 -0.9 270)
+		(layer "F.SilkS")
+		(uuid "b6d00012-4889-4e83-aac2-2c9491e61326")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L"
+		(at -0.25 2 180)
+		(layer "F.Fab")
+		(uuid "bb7d2f0d-0183-4a1d-8334-588c78db72d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d6e2f40-f9e1-4a5e-ade3-3134479c9397")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Inductor"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "61680691-e0df-477a-beeb-f8e8ad16df06")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.3 -0.1) (xy 0.3 -0.1) (xy 0.3 0.1) (xy -0.3 0.1)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "f30aaa45-b02c-4fdf-a07c-971672d611bb")
+	)
+	(fp_line
+		(start -0.5 -0.25)
+		(end 0.5 -0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9aa0e1c8-9a17-434c-afc6-e3df3b206959")
+	)
+	(fp_line
+		(start -0.5 0.25)
+		(end -0.5 -0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0f395939-594c-450b-b882-aa2083f18449")
+	)
+	(fp_line
+		(start 0.5 -0.25)
+		(end 0.5 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3d4150d9-6792-4f12-928e-f22bf40f908c")
+	)
+	(fp_line
+		(start 0.5 0.25)
+		(end -0.5 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b2eb7d4-161a-4f11-b75b-eafb5d111f42")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.3 -0.8 270)
+		(layer "F.Fab")
+		(uuid "edc7bfb4-9a51-45c4-a1e4-abcdba9349b7")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.4 0)
+		(size 0.4 0.2)
+		(layers "F.Cu")
+		(uuid "5b6735a5-6101-4d0f-9125-a369146b2ea3")
+	)
+	(pad "2" smd rect
+		(at 0.4 0)
+		(size 0.4 0.2)
+		(layers "F.Cu")
+		(uuid "7c2ac3ca-9c08-4358-bb68-d21ccdf3d2c8")
+	)
+	(embedded_fonts no)
+	(model "${AI6YP_3DMODEL_DIR}/L_0603_1608Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

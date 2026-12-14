@@ -1,0 +1,230 @@
+(footprint "Potentiometer_3x3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Potentiometer, horizontal, Bourns 3314S, http://www.bourns.com/docs/Product-Datasheets/3314.pdf")
+	(tags "Potentiometer horizontal Bourns 3314S")
+	(property "Reference" "REF**"
+		(at 0 -4.15 0)
+		(layer "F.SilkS")
+		(uuid "eda1c657-3e6e-4a95-8a57-26883c8b24cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Potentiometer_3x3"
+		(at 0 4.15 0)
+		(layer "F.Fab")
+		(uuid "6cf6bddc-9a7b-44c1-90de-6c6b24bd8377")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ec86f36-3c89-42df-b509-2133f1c4dae6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a80ad45-41c9-4b33-bc17-7154f51c9686")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.7 -1.7)
+		(end -1.7 0.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2bec51d4-0d92-4882-9a83-b82ea875f33c")
+	)
+	(fp_line
+		(start -1.7 -1.7)
+		(end -1.1 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c20e7f96-d6b5-4e4f-81dd-680e754ff196")
+	)
+	(fp_line
+		(start -0.2 2.5)
+		(end 0.2 2.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ec54d6fd-6d79-4a72-877f-2263213b3470")
+	)
+	(fp_line
+		(start 1.2 -1.7)
+		(end 1.7 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed3d60f0-009b-4ae6-9e83-2ce23dd9452a")
+	)
+	(fp_line
+		(start 1.7 -1.7)
+		(end 1.7 0.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b56f3484-9aed-4f54-9e86-190ab3310655")
+	)
+	(fp_line
+		(start -1.8 -2.4)
+		(end -1.8 2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "08691cdb-529f-4249-8ae2-d66ca1aaa606")
+	)
+	(fp_line
+		(start -1.8 2.6)
+		(end 1.8 2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9414b682-4e6e-4cb3-bee9-3a41e11671fc")
+	)
+	(fp_line
+		(start 1.8 -2.4)
+		(end -1.8 -2.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf556795-9155-4e75-b5e3-c051590a5f53")
+	)
+	(fp_line
+		(start 1.8 2.6)
+		(end 1.8 -2.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "50026055-39da-4b88-9ef2-01f393088b4a")
+	)
+	(fp_line
+		(start -1.6 -2.2)
+		(end -1.6 2.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c3407ee-0dc7-46a1-8892-756f1a9e0f8f")
+	)
+	(fp_line
+		(start -1.6 -2.2)
+		(end 1.6 -2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d221823b-ea6f-41fd-83f7-9789750e9f84")
+	)
+	(fp_line
+		(start -1.6 2.4)
+		(end 1.6 2.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bd7bc050-86df-463a-94fd-c2bb28633089")
+	)
+	(fp_line
+		(start 1.6 2.4)
+		(end 1.6 -2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "681ae425-081a-4e0e-8e78-120f2c19937a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "99eee56b-6df9-44de-99cb-ad46b708f0f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1 1.8)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2083333333)
+		(uuid "c9146c3c-d01c-430b-bd4a-5cfbf8e37b49")
+	)
+	(pad "2" smd roundrect
+		(at 0 -1.4)
+		(size 1.6 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15625)
+		(uuid "7b0be6aa-b4b7-4b48-9fbf-2d382ecbcdab")
+	)
+	(pad "3" smd roundrect
+		(at 1 1.8)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2108333333)
+		(uuid "ae583f27-a65a-4cbc-b163-f237b00820b2")
+	)
+	(embedded_fonts no)
+	(model "${KICAD8_3DMODEL_DIR}/Potentiometer_SMD.3dshapes/Potentiometer_Bourns_3314S_Horizontal.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
